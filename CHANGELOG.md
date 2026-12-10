@@ -9,6 +9,8 @@ number at release time, and CI publishes that section as the GitHub Release note
 
 ## [Unreleased]
 
+## [0.1.10] - 2026-12-10
+
 ### Added
 - **Demo mode** (`KUBUNO_DEMO_MODE=1`, set by the core on a public demo). The first time a user lists their wikis, a small fictional wiki with four linked sample pages is created (idempotent, `example.com` data only).
 
@@ -183,7 +185,8 @@ number at release time, and CI publishes that section as the GitHub Release note
 - Default application background token aligned with the core (`--body-bg` `#f8fafd`). Only
   visible when the module runs standalone: inside the shell the active theme sets it.
 
-[Unreleased]: https://github.com/kubuno/wiki/compare/v0.1.9...HEAD
+[Unreleased]: https://github.com/kubuno/wiki/compare/v0.1.10...HEAD
+[0.1.10]: https://github.com/kubuno/wiki/releases/tag/v0.1.10
 [0.1.9]: https://github.com/kubuno/wiki/releases/tag/v0.1.9
 [0.1.8]: https://github.com/kubuno/wiki/releases/tag/v0.1.8
 [0.1.7]: https://github.com/kubuno/wiki/releases/tag/v0.1.7
