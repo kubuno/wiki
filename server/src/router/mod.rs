@@ -41,6 +41,8 @@ pub fn build(state: AppState) -> Router {
         .route("/wikis/:id/category/:slug", get(special::category_members))
         .route("/wikis/:id/search", get(search::search))
         .route("/namespaces", get(special::namespaces))
+        // Demo mode: seed a fictional wiki on first access (no-op otherwise).
+        .layer(middleware::from_fn_with_state(state.clone(), crate::services::demo::demo_seed))
         .layer(middleware::from_fn_with_state(state.clone(), require_auth))
         .with_state(state.clone());
 

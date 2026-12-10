@@ -9,6 +9,9 @@ number at release time, and CI publishes that section as the GitHub Release note
 
 ## [Unreleased]
 
+### Added
+- **Demo mode** (`KUBUNO_DEMO_MODE=1`, set by the core on a public demo). The first time a user lists their wikis, a small fictional wiki with four linked sample pages is created (idempotent, `example.com` data only).
+
 ## [0.1.9] - 2026-12-10
 
 ### Changed

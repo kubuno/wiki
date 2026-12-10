@@ -1,4 +1,5 @@
 pub mod content_files;
+pub mod demo;
 pub mod link_service;
 pub mod page_service;
 pub mod permission_service;
