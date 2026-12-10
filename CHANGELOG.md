@@ -9,6 +9,8 @@ number at release time, and CI publishes that section as the GitHub Release note
 
 ## [Unreleased]
 
+## [0.1.9] - 2026-12-10
+
 ### Changed
 
 - Visual Studio web projects (`.esproj`) now reference `Kubuno.Web.Sdk` 1.0.2, the version shipped with the Kubuno Visual Studio extension, which removes the MSB4240 conflicting-version warning when building a solution.
@@ -173,7 +175,8 @@ number at release time, and CI publishes that section as the GitHub Release note
 - Default application background token aligned with the core (`--body-bg` `#f8fafd`). Only
   visible when the module runs standalone: inside the shell the active theme sets it.
 
-[Unreleased]: https://github.com/kubuno/wiki/compare/v0.1.8...HEAD
+[Unreleased]: https://github.com/kubuno/wiki/compare/v0.1.9...HEAD
+[0.1.9]: https://github.com/kubuno/wiki/releases/tag/v0.1.9
 [0.1.8]: https://github.com/kubuno/wiki/releases/tag/v0.1.8
 [0.1.7]: https://github.com/kubuno/wiki/releases/tag/v0.1.7
 [0.1.6]: https://github.com/kubuno/wiki/releases/tag/v0.1.6
