@@ -13,6 +13,7 @@ number at release time, and CI publishes that section as the GitHub Release note
 - **Demo mode** (`KUBUNO_DEMO_MODE=1`, set by the core on a public demo). The first time a user lists their wikis, a small fictional wiki with four linked sample pages is created (idempotent, `example.com` data only).
 
 ### Fixed
+- Saving a wiki page no longer fails with a 404 when the drive module is reached directly: the module now sends its drive calls through the core IPC relay (like notes, flow and office), so page creation and the demo sample pages work. The obsolete `core.files_url` setting is removed.
 - `build_kbpkg.sh` no longer fails on Windows (Git Bash) with "Système non pris en charge : Windows_NT": the `OS` environment variable that Windows sets is now recognised (as are MINGW/MSYS/Cygwin `uname` values) and maps to the `windows` target.
 
 ## [0.1.9] - 2026-12-10
@@ -67,6 +68,7 @@ number at release time, and CI publishes that section as the GitHub Release note
   turns SQL migrations, scripts, manifests or sources into CRLF. A database
   migrated by a Linux build is therefore no longer refused by a Windows or macOS
   build of the same version because its migration checksums differ.
+
 
 ## [0.1.8] - 2026-09-18
 

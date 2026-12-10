@@ -189,10 +189,7 @@ async fn main() -> Result<()> {
     }
 
     let http = Client::new();
-    let files_client = Arc::new(kubuno_wiki::files_client::FilesClient::new(
-        settings.core.files_url.clone(),
-        settings.core.internal_secret.clone(),
-    ));
+    let files_client = Arc::new(settings.core.files_client());
 
     // Instance settings: compiled defaults, then one read from the core so the
     // first saves and template renders see the administrator's limits.
